@@ -26,4 +26,4 @@ Um sistema web de gestão para academia que permite cadastrar, buscar, editar e 
   - `FormAluno`: `nome`, `cpf` e `email` (inputs controlados do formulário).
 
 ## Link do Figma
-(em casa: cole aqui o link de compartilhamento)
+(https://www.figma.com/proto/07X5GKXjRybx6XlfYgK0Nu/Untitled?node-id=5-2&t=EDUVtk4SXcAtFbhL-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=5%3A608)
